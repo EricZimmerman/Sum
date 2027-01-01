@@ -6,7 +6,7 @@ access counts, DNS and virtual machine information. Results are exported to CSV.
 
 | | |
 |---|---|
-| **Version** | 2026.12.0 |
+| **Version** | 2027.1.1 |
 | **Download** | [.NET 10](https://download.ericzimmermanstools.com/net/SumECmd.zip) (recommended) &middot; [.NET Framework 4.7.2](https://download.ericzimmermanstools.com/SumECmd.zip) |
 | **All tools** | [ericzimmerman.github.io](https://ericzimmerman.github.io) or [Get-ZimmermanTools](https://download.ericzimmermanstools.com/Get-ZimmermanTools.zip), which downloads them all and keeps them current |
 | **Changes** | [ChangeLog](https://ericzimmerman.github.io/changelog/) |
@@ -87,10 +87,11 @@ There is no need to repair anything by hand any more. `esentutl.exe /mh <dbname>
 | `0` | Success. Databases that are damaged or missing from the `-d` folder are reported but are not a failure |
 | `1` | The tool failed: invalid arguments, a missing `-d` folder, a database it can't read (access denied, locked), a `--temp` folder that can't be written to, an export that failed, or a system other than Windows |
 
-## What's new in 2026.12
+## What's new in 2027.1
 
 - Repairing a dirty database with `esentutl /p` no longer holds a run up for 30 minutes: it is stopped when it does nothing for a
   minute, or after 5 minutes. A message says when a repair starts (Issues #270).
+- Updated libraries.
 
 ## What's new in 2026.11
 
